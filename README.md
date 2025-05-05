@@ -1,0 +1,2 @@
+# attendeceQr
+absence attendeceQr
