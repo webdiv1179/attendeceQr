@@ -9,35 +9,42 @@
                 <li class="menu-title" data-key="t-menu">Menu</li>
 
                 <li>
-                    <a href="/">
+                    <a href="{{route('Cms.index')}}">
                         <i data-feather="home"></i>
                         <span data-key="t-dashboard">Dashboard</span>
                     </a>
                 </li>
 
                 <li>
-                    <a href="/">
+                    <a href="{{route('Users.index')}}">
                         <i data-feather="users"></i>
                         <span data-key="t-users">Users</span>
                     </a>
                 </li>
 
                 <li>
-                    <a href="/">
+                    <a href="{{route('attendances.index')}}">
                         <i data-feather="check-square"></i>
                         <span data-key="t-attendance">Attendance</span>
                     </a>
                 </li>
 
                 <li>
-                    <a href="/">
+                    <a href="{{route('courses.index')}}">
                         <i data-feather="book"></i>
                         <span data-key="t-courses">Courses</span>
                     </a>
                 </li>
 
                 <li>
-                    <a href="/">
+                    <a href="{{route('course-users.index')}}">
+                        <i data-feather="book"></i>
+                        <span data-key="t-courses">Users Courses </span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{{route('lectures.index')}}">
                         <i data-feather="calendar"></i>
                         <span data-key="t-lecture">Lecture</span>
                     </a>

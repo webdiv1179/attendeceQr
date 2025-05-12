@@ -37,6 +37,13 @@ return [
             'throw' => false,
             'report' => false,
         ],
+        'imgs' => [
+            'driver' => 'local',
+            'root' => public_path('imgs'),
+            'url' => env('APP_URL').'/storage',
+            'visibility' => 'public',
+            'throw' => false,
+        ],
 
         'public' => [
             'driver' => 'local',
