@@ -35,6 +35,8 @@ Route::prefix('admin')->group(function () {
         Route::resource('attendances', AttendanceController::class);
         Route::resource('course-users', CourseUserController::class);
 
+        Route::get('/attend', [AttendanceController::class, 'scanPage'])->name('attend.scan');
+        Route::post('/attend', [AttendanceController::class, 'storeFromScan'])->name('attend.submit');
 
 
         // Route::resource('roles', RoleController::class)->names([

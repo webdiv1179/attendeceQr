@@ -23,107 +23,107 @@
         </div>        <!-- end page title -->
 
         <div class="row">
+            <!-- Students -->
             <div class="col-xl-3 col-md-6">
-                <!-- card -->
                 <div class="card card-h-100">
-                    <!-- card body -->
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-6">
-                                <span class="text-muted mb-3 lh-1 d-block text-truncate">My Wallet</span>
+                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Students</span>
                                 <h4 class="mb-3">
-                                    $<span class="counter-value" data-target="865.2">0</span>k
+                                    <span class="counter-value" data-target="{{ $studentsCount }}">0</span>
                                 </h4>
                             </div>
-
                             <div class="col-6">
-                                <div id="mini-chart1" data-colors='["#5156be"]' class="apex-charts mb-2"></div>
+                                <div class="text-end">
+                                    <i class="fa fa-users fa-2x text-primary"></i>
+                                </div>
                             </div>
                         </div>
                         <div class="text-nowrap">
-                            <span class="badge bg-success-subtle text-success">+$20.9k</span>
-                            <span class="ms-1 text-muted font-size-13">Since last week</span>
+                            <span class="badge bg-success-subtle text-success">Active</span>
                         </div>
-                    </div><!-- end card body -->
-                </div><!-- end card -->
-            </div><!-- end col -->
+                    </div>
+                </div>
+            </div>
 
+            <!-- Teachers -->
             <div class="col-xl-3 col-md-6">
-                <!-- card -->
                 <div class="card card-h-100">
-                    <!-- card body -->
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-6">
-                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Number of Trades</span>
+                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Teachers</span>
                                 <h4 class="mb-3">
-                                    <span class="counter-value" data-target="6258">0</span>
+                                    <span class="counter-value" data-target="{{ $teachersCount }}">0</span>
                                 </h4>
                             </div>
                             <div class="col-6">
-                                <div id="mini-chart2" data-colors='["#5156be"]' class="apex-charts mb-2"></div>
+                                <div class="text-end">
+                                    <i class="fa fa-chalkboard-teacher fa-2x text-warning"></i>
+                                </div>
                             </div>
                         </div>
                         <div class="text-nowrap">
-                            <span class="badge bg-danger-subtle text-danger">-29 Trades</span>
-                            <span class="ms-1 text-muted font-size-13">Since last week</span>
+                            <span class="badge bg-info-subtle text-info">Active</span>
                         </div>
-                    </div><!-- end card body -->
-                </div><!-- end card -->
-            </div><!-- end col-->
+                    </div>
+                </div>
+            </div>
 
+            <!-- Admins -->
             <div class="col-xl-3 col-md-6">
-                <!-- card -->
                 <div class="card card-h-100">
-                    <!-- card body -->
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-6">
-                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Invested Amount</span>
+                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Admins</span>
                                 <h4 class="mb-3">
-                                    $<span class="counter-value" data-target="4.32">0</span>M
+                                    <span class="counter-value" data-target="{{ $adminsCount }}">0</span>
                                 </h4>
                             </div>
                             <div class="col-6">
-                                <div id="mini-chart3" data-colors='["#5156be"]' class="apex-charts mb-2"></div>
+                                <div class="text-end">
+                                    <i class="fa fa-user-shield fa-2x text-danger"></i>
+                                </div>
                             </div>
                         </div>
                         <div class="text-nowrap">
-                            <span class="badge bg-success-subtle text-success">+ $2.8k</span>
-                            <span class="ms-1 text-muted font-size-13">Since last week</span>
+                            <span class="badge bg-danger-subtle text-danger">Privileged</span>
                         </div>
-                    </div><!-- end card body -->
-                </div><!-- end card -->
-            </div><!-- end col -->
+                    </div>
+                </div>
+            </div>
 
+            <!-- Courses -->
             <div class="col-xl-3 col-md-6">
-                <!-- card -->
                 <div class="card card-h-100">
-                    <!-- card body -->
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-6">
-                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Profit Ration</span>
+                                <span class="text-muted mb-3 lh-1 d-block text-truncate">Courses</span>
                                 <h4 class="mb-3">
-                                    <span class="counter-value" data-target="12.57">0</span>%
+                                    <span class="counter-value" data-target="{{ $coursesCount }}">0</span>
                                 </h4>
                             </div>
                             <div class="col-6">
-                                <div id="mini-chart4" data-colors='["#5156be"]' class="apex-charts mb-2"></div>
+                                <div class="text-end">
+                                    <i class="fa fa-book fa-2x text-success"></i>
+                                </div>
                             </div>
                         </div>
                         <div class="text-nowrap">
-                            <span class="badge bg-success-subtle text-success">+2.95%</span>
-                            <span class="ms-1 text-muted font-size-13">Since last week</span>
+                            <span class="badge bg-primary-subtle text-primary">Available</span>
                         </div>
-                    </div><!-- end card body -->
-                </div><!-- end card -->
-            </div><!-- end col -->
-        </div><!-- end row-->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end row-->
 
 
         <div class="row">
-            <div class="col-xl-12">
+            {{-- <div class="col-xl-12">
                 <div class="card">
                     <div class="card-header">
                         <h4 class="card-title">Attendece table</h4>
@@ -168,7 +168,7 @@
                     <!-- end card body -->
                 </div>
                 <!-- end card -->
-            </div>
+            </div> --}}
             <!-- end col -->
 
         </div>

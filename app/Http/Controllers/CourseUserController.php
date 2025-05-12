@@ -12,12 +12,37 @@ class CourseUserController extends Controller
     //
 
     public function index()
-{
-    $courseUsers = course_user::with('course', 'user')->latest()->paginate(10);
-    return view('Dashboards.courseUserss.index', compact('courseUsers'));
-}
+    {
+        if (auth()->user()->role === 'student') {
+            $courseUsers = course_user::with('course', 'user')
+                ->where('user_id', auth()->id())
+                ->latest()
+                ->paginate(10);
+        } else {
+            $courseUsers = course_user::with('course', 'user')
+                ->latest()
+                ->paginate(10);
+        }
 
-public function create()
+        return view('Dashboards.courseUserss.index', compact('courseUsers'));
+    }
+    // public function index()
+    // {
+    //     $query = course_user::with('course', 'user')->latest();
+
+    //     if (auth()->user()->role === 'student') {
+    //         $query->where('user_id', auth()->id());
+    //     }
+
+    //     $courseUsers = $query->paginate(10);
+
+    //     return view('Dashboards.courseUserss.index', compact('courseUsers'));
+    // }
+
+
+
+
+    public function create()
 {
     $action = route('course-users.store');
     $courseUser = new course_user();

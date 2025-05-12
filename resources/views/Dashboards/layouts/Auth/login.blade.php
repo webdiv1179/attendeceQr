@@ -35,7 +35,7 @@
                             <div class="d-flex flex-column h-100">
                                 <div class="mb-4 mb-md-5 text-center">
                                     <a href="#" class="d-block auth-logo">
-                                        <img src="{{asset('assets/images/logo-sm.svg')}}" alt="" height="28"> <span class="logo-txt">Minia</span>
+                                        <img src="{{asset('logo eduqr.png')}}" alt="" height="28"> <span class="logo-txt">Farah Herez</span>
                                     </a>
                                 </div>
                                 @if ($errors->any())
@@ -116,15 +116,15 @@
                                         </ul>
                                     </div>
 
-                                    <div class="mt-5 text-center">
+                                    {{-- <div class="mt-5 text-center">
                                         <p class="text-muted mb-0">Don't have an account ? <a href="auth-register.html" class="text-primary fw-semibold"> Signup now </a> </p>
-                                    </div>
+                                    </div> --}}
                                 </div>
                                 <div class="mt-4 mt-md-5 text-center">
                                     <p class="mb-0">© <script>
                                             document.write(new Date().getFullYear())
 
-                                        </script> Minia . Crafted with <i class="mdi mdi-heart text-danger"></i> by Themesbrand</p>
+                                        </script> Farah . Crafted with <i class="mdi mdi-heart text-danger"></i> by Farah Herez</p>
                                 </div>
                             </div>
                         </div>
@@ -173,10 +173,10 @@
                                                     <div class="mt-4 pt-3 pb-5">
                                                         <div class="d-flex align-items-start">
                                                             <div class="flex-shrink-0">
-                                                                <img src="assets/images/users/avatar-1.jpg" class="avatar-md img-fluid rounded-circle" alt="...">
+                                                                <img src="{{asset('logo eduqr.png')}}" class="avatar-md img-fluid rounded-circle" alt="...">
                                                             </div>
                                                             <div class="flex-grow-1 ms-3 mb-4">
-                                                                <h5 class="font-size-18 text-white">Richard Drews
+                                                                <h5 class="font-size-18 text-white">Farah Herez
                                                                 </h5>
                                                                 <p class="mb-0 text-white-50">Web Designer</p>
                                                             </div>
@@ -198,10 +198,10 @@
                                                     <div class="mt-4 pt-3 pb-5">
                                                         <div class="d-flex align-items-start">
                                                             <div class="flex-shrink-0">
-                                                                <img src="assets/images/users/avatar-2.jpg" class="avatar-md img-fluid rounded-circle" alt="...">
+                                                                <img src="{{asset('logo eduqr.png')}}" class="avatar-md img-fluid rounded-circle" alt="...">
                                                             </div>
                                                             <div class="flex-grow-1 ms-3 mb-4">
-                                                                <h5 class="font-size-18 text-white">Rosanna French
+                                                                <h5 class="font-size-18 text-white">Farah Herez
                                                                 </h5>
                                                                 <p class="mb-0 text-white-50">Web Developer</p>
                                                             </div>
@@ -222,9 +222,9 @@
                                                         feel.”</h4>
                                                     <div class="mt-4 pt-3 pb-5">
                                                         <div class="d-flex align-items-start">
-                                                            <img src="assets/images/users/avatar-3.jpg" class="avatar-md img-fluid rounded-circle" alt="...">
+                                                            <img src="{{asset('logo eduqr.png')}}" class="avatar-md img-fluid rounded-circle" alt="...">
                                                             <div class="flex-1 ms-3 mb-4">
-                                                                <h5 class="font-size-18 text-white">Ilse R. Eaton</h5>
+                                                                <h5 class="font-size-18 text-white">Farah Herez</h5>
                                                                 <p class="mb-0 text-white-50">Manager
                                                                 </p>
                                                             </div>
